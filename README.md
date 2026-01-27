@@ -1,15 +1,15 @@
-# 💫 Hi 👋, I'm Adarsh Maurya
-**Computer Science Engineer (CSE) | IT Intern at Tata Advanced Systems Limited (TASL) | Web & Software Developer**
+# 💫 Hi 👋, I'm Shivam Singh
+**Computer Science Engineer (CSE) | IT Intern at Team Teki Systems Ltd. | Web & Software Developer**
 
-Email Me 👉 ✉️ **adarshmauryacse@gmail.com** For collaboration, projects, or opportunities. 😊😊
+Email Me 👉 ✉️ **shivasing6386@gmail.com** For collaboration, projects, or opportunities. 😊😊
 
 - 🔭 **I’m currently working on:** AI-powered web applications and academic & real-world projects
 - 🌱 **I’m currently learning:** MERN Stack (MongoDB, Express.js, React.js, Node.js) & DevOps basics
 - 🎗️ **I’m looking to collaborate on:** Web Development, Full-Stack projects, and AI-based systems
 - 🤔 **I’m looking for help with:** Advanced MERN stack, system design, and DevOps practices
 - 💬 **Ask me about:** HTML, CSS, JavaScript, Node.js, Python, Java, Web Projects
-- 📫 **How to reach me:** 📧 adarshmaurya1912@gmail.com, https://www.linkedin.com/in/adarsh295
-- 😄 **Pronouns:** AdarshScript
+- 📫 **How to reach me:** 📧 shivasing6386@gmail.com, https://www.linkedin.com/in/adarsh295
+- 😄 **Pronouns:** Shivam
 - ⚡ **Fun fact:** I love building things with code — and learning never stops 🚀
 
 
