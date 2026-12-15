@@ -14,7 +14,7 @@ Email Me 👉 ✉️ **shivasing6386@gmail.com** For collaboration, projects, or
 
 
 ## 🌐 Socials:
- [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/its_adarsh__19) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/adarsh295) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:adarshmauryacse@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-555555.svg?logo=google-chrome&logoColor=white)](https://adarsh-maurya-jwlchvq.gamma.site/adarshscript295) [![Internship](https://img.shields.io/badge/Internship-Tata%20Advanced%20Systems%20Limited-003A8F.svg?logo=briefcase&logoColor=white)](#)
+ [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/hars_hofficial45) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/shivamsingh) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shivasing6386@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-555555.svg?logo=google-chrome&logoColor=white)](https://adarsh-maurya-jwlchvq.gamma.site/adarshscript295)
 
 
 
